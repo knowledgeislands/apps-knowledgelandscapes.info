@@ -1,5 +1,5 @@
 ---
-areas: { SITE: 0 }
+ki-areas: { SITE: 0 }
 ---
 
 # Roadmap issue ledger

@@ -8,12 +8,9 @@
   "compatibility_date": "2026-11-01",
   // Eleventy builds to dist/ inside this workspace; the Worker serves it directly.
   "assets": { "directory": "dist" },
-  // Custom domains — apex plus www (www → apex via a Cloudflare redirect rule).
-  "routes": [
-    { "pattern": "knowledgelandscapes.info", "custom_domain": true },
-    { "pattern": "www.knowledgelandscapes.info", "custom_domain": true }
-  ],
-  // The custom domains are the only addresses: no workers.dev or preview URL.
+  // Custom domain — the apex only. www is no Workers custom domain: a zone redirect rule sends it to the apex.
+  "routes": [{ "pattern": "knowledgelandscapes.info", "custom_domain": true }],
+  // The custom domain is the only address: no workers.dev or preview URL.
   // Both default to on.
   "workers_dev": false,
   "preview_urls": false,

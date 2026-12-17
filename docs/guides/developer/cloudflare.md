@@ -17,7 +17,7 @@ Do not configure a Pages deploy directory. The `assets.directory` field in `apps
 
 ## Domains
 
-The canonical domain is `knowledgelandscapes.info`. The Worker also receives `www.knowledgelandscapes.info`; configure a permanent Cloudflare redirect from `www` to the canonical apex while preserving the request path and query string.
+The canonical domain is `knowledgelandscapes.info`. A proxied `www` DNS record (`AAAA 100::`) gives `www.knowledgelandscapes.info` an address, and a zone Single Redirect rule, `www to apex (301)`, sends it to the apex with a permanent (301) redirect that keeps the request path and query string: when `http.host eq "www.knowledgelandscapes.info"`, dynamic URL `wildcard_replace(http.request.full_uri, r"http*://www.knowledgelandscapes.info/*", r"https://knowledgelandscapes.info/${2}")`, status 301, preserve query string off. The record and rule live in the dashboard, not in `wrangler.jsonc`; a deploy leaves them alone (live, checked 17 December 2026).
 
 Keep the `workers.dev` route disabled for the production service unless an operator explicitly decides to retain it as a diagnostic endpoint.
 

@@ -31,4 +31,4 @@ Commits follow `ki-git`. If a unit cannot yet be verified, report the checkpoint
 
 ## Cross-repository choreography
 
-Knowledge Islands repositories hand work and rollouts to one another as a line in the receiving work's `messages.md`, never as a record in one another's roadmap or triage, as Kris set under HANDOFF-AS-MESSAGE on 2026-10-20. The receiving repository owns its priority, plan and execution.
+Knowledge Islands repositories hand work and rollouts to one another as a line in the receiving work's `messages.md`, never as a record in one another's roadmap or triage. The receiving repository owns its priority, plan and execution.

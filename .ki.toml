@@ -36,8 +36,7 @@ maturity = "founding"
 # -----------------------------------------------------------------------------
 
 [skills.ki-repo-website]
-
-[skills.ki-repo-website-content]
+implementation = "content"
 
 [skills.ki-repo-website-cloudflare]
 

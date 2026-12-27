@@ -49,10 +49,6 @@ maturity = "founding"
 
 [skills.ki-env-binding]
 
-[skills.ki-env-binding-claude]
-
-[skills.ki-env-binding-chatgpt]
-
 [skills.ki-env-housekeeping]
 
 [skills.ki-env-housekeeping-claude]
